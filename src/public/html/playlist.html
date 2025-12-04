@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!--
+  파일 경로: src/public/html/playlist.html
+  이 HTML 문서는 JSP 프로젝트의 화면을 구성하는 페이지입니다.
+-->
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Playlist - SoundClone</title>
+    <link rel="stylesheet" href="/css/index.css" />
+    <link rel="stylesheet" href="/css/track.css" />
+    <link rel="stylesheet" href="/css/playlist.css">
+</head>
+
+<body>
+    <!-- 헤더 영역: 로고, 상단 메뉴, 공통 네비게이션 UI -->
+    <header class="navbar">
+        <a class="logo" href="/html/home.html">🎵 SoundClone</a>
+        <!-- 내비게이션 바: 페이지 이동 링크 모음 -->
+        <nav>
+            <!-- 리스트 영역: 메뉴 또는 항목 목록 표현 -->
+            <ul class="menu">
+                <li><a href="/html/home.html">Home</a></li>
+                <li><a href="/html/library.html">Library</a></li>
+            </ul>
+        </nav>
+        <div class="search-container">
+            <div class="search-box">
+                <!-- 텍스트 입력 필드 -->
+                <input id="header-track-search" type="text" placeholder="Search for artists, bands, tracks, podcasts" />
+                <!-- 버튼 요소: 클릭 시 자바스크립트 동작 또는 폼 전송 등을 수행 -->
+                <button class="search-btn">🔍</button>
+                <div id="header-search-results" class="search-results-box" style="display:none;"></div>
+            </div>
+        </div>
+        <div class="user-buttons" id="authArea"></div>
+    </header>
+
+    <!-- 메인 콘텐츠 영역: 페이지의 핵심 내용이 출력되는 부분 -->
+    <main class="main-content">
+        <div class="playlist-header">
+            <div class="playlist-cover-large">🎵</div>
+            <div class="playlist-info">
+                <span class="playlist-label">Playlist</span>
+                <h1 id="playlist-title">Loading...</h1>
+                <p id="playlist-meta">Created by You</p>
+                <!-- 버튼 요소: 클릭 시 자바스크립트 동작 또는 폼 전송 등을 수행 -->
+                <button id="delete-playlist-btn" class="delete-track-btn" style="margin-top:10px;">플레이리스트 삭제</button>
+            </div>
+        </div>
+
+        <div class="search-section">
+            <!-- 텍스트 입력 필드 -->
+            <input type="text" id="track-search" placeholder="곡 제목이나 아티스트를 검색하여 추가하세요..." />
+            <div id="search-results" class="search-results-box" style="display:none;"></div>
+        </div>
+
+        <div class="tracklist-section">
+            <div id="playlist-tracks">
+            </div>
+        </div>
+    </main>
+
+    <!-- 푸터 영역: 저작권, 추가 링크, 보조 정보 -->
+    <footer class="player-bar">
+        <div class="player-bar-section">
+            <!-- 버튼 요소: 클릭 시 자바스크립트 동작 또는 폼 전송 등을 수행 -->
+            <button id="footer-play-pause-btn" class="bar-btn"><span class="icon play">▶</span><span class="icon pause">⏸</span></button>
+            <span id="footer-current-time">0:00</span>
+            <input type="range" id="progress-bar" min="0" max="100" value="0" />
+            <span id="footer-duration-time">0:00</span>
+            <input type="range" id="volume-slider" min="0" max="100" value="80" />
+            <span class="volume-icon">🔊</span>
+        </div>
+    </footer>
+
+    <script src="/js/router.js"></script>
+    <script src="/js/globalPlayer.js"></script>
+    <script src="/js/library.js"></script>
+    <script src="/js/player.js"></script>
+
+    <script>
+        // [중요] initPlaylistPage 로직을 전역에서 가져와 실행 (내부 스크립트 제거)
+        if (typeof window.initPlaylistPage === 'function') {
+            window.initPlaylistPage();
+        }
+    </script>
+</body>
+
+</html>

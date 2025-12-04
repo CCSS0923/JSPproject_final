@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<!--
+  파일 경로: src/public/html/library/albums.html
+  이 HTML 문서는 JSP 프로젝트의 화면을 구성하는 페이지입니다.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/css/index.css" />
+  <link rel="stylesheet" href="/css/library.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <!-- 헤더 영역: 로고, 상단 메뉴, 공통 네비게이션 UI -->
+  <header class="navbar">
+    <a class="logo" href="/html/home.html">🎵 SoundClone</a>
+    <!-- 내비게이션 바: 페이지 이동 링크 모음 -->
+    <nav>
+      <!-- 리스트 영역: 메뉴 또는 항목 목록 표현 -->
+      <ul class="menu">
+        <li><a href="/html/home.html">Home</a></li>
+        <li><a href="/html/library.html" class="active">Library</a></li>
+      </ul>
+    </nav>
+    <div class="search-container">
+      <div class="search-box">
+        <!-- 텍스트 입력 필드 -->
+        <input id="header-track-search" type="text" placeholder="Search for artists, bands, tracks, podcasts" />
+        <!-- 버튼 요소: 클릭 시 자바스크립트 동작 또는 폼 전송 등을 수행 -->
+        <button class="search-btn">🔍</button>
+        <div id="header-search-results" class="search-results-box" style="display:none;"></div>
+      </div>
+    </div>
+    <div class="user-buttons" id="authArea"></div>
+  </header>
+
+    <!-- 내비게이션 바: 페이지 이동 링크 모음 -->
+    <nav class="library-nav">
+      <!-- 리스트 영역: 메뉴 또는 항목 목록 표현 -->
+      <ul class="library-tabs">
+        <li><a href="/html/library.html">Overview</a></li>
+        <li><a href="/html/library/likes.html">Likes</a></li>
+        <li><a href="/html/library/playlists.html">Playlists</a></li>
+        <li><a href="/html/library/albums.html" class="tab-active">Albums</a></li>
+        <li><a href="/html/library/following.html">Following</a></li>
+        <li><a href="/html/library/history.html">History</a></li>
+      </ul>
+    </nav>
+    <!-- 메인 콘텐츠 영역: 페이지의 핵심 내용이 출력되는 부분 -->
+    <main class="main-content library-content">
+      <!-- 섹션 영역: 관련 있는 UI 요소들을 묶은 구역 -->
+      <section class="content-section">
+          <h2 class="section-title">Albums</h2>
+          <div class="album-row" id="library-albums-list"></div>
+      </section>
+    </main>
+    <!-- <footer class="library-footer">
+    <a href="#">Legal</a> · 
+    <a href="#">Privacy</a> · 
+    <a href="#">Cookie Policy</a> · 
+    <a href="#">Cookie Manager</a> · 
+    <a href="#">Imprint</a> · 
+    <a href="#">Artist Resources</a> · 
+    <a href="#">Charts</a>
+  </footer> -->
+
+  <script src="/js/router.js"></script>
+	<script src="/js/globalPlayer.js"></script>
+  <script src="/js/library.js"></script>
+	<script src="/js/player.js"></script>
+</body>
+</html>

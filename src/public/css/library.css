@@ -1,0 +1,263 @@
+/*
+  파일 경로: src/public/css/library.css
+  이 CSS 파일은 JSP 프로젝트 화면의 시각적 스타일(레이아웃, 색상, 폰트 등)을 정의합니다.
+*/
+
+/* 선택자 "/* library.css (신규 파일)
+  - index.css와 home.css의 스타일을 일부 보완합니다. 
+*/
+
+/* index.html의 헤더 링크 활성화 스타일 */
+/* .navbar .menu li a.active"에 대한 스타일 정의 */
+/* library.css (신규 파일)
+  - index.css와 home.css의 스타일을 일부 보완합니다. 
+*/
+
+/* index.html의 헤더 링크 활성화 스타일 */
+.navbar .menu li a.active {
+  background: rgba(255, 255, 255, 0.2);
+}/* 선택자 "/* 2. 라이브러리 탭 메뉴 */
+/* .library-nav"에 대한 스타일 정의 */
+
+
+/* 2. 라이브러리 탭 메뉴 */
+.library-nav {
+  width: 100%;
+  background-color: #232323; /* 헤더보다 약간 밝은 배경 */
+  border-bottom: 1px solid #333;
+  padding: 0 40px;
+  box-sizing: border-box;
+}/* 선택자 ".library-tabs"에 대한 스타일 정의 */
+
+
+.library-tabs {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}/* 선택자 ".library-tabs li a"에 대한 스타일 정의 */
+
+
+.library-tabs li a {
+  display: block;
+  padding: 14px 4px;
+  color: #aaa;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}/* 선택자 ".library-tabs li a:hover"에 대한 스타일 정의 */
+
+
+.library-tabs li a:hover {
+  color: #fff;
+}/* 선택자 ".library-tabs li a.tab-active"에 대한 스타일 정의 */
+
+
+.library-tabs li a.tab-active { /*두번째 내비게이션바에서 선택된 항목을 나타내기 위한 클래스*/
+  color: #ff5500;
+  border-bottom-color: #ff5500;
+}/* 선택자 "/* 3. 메인 콘텐츠 */
+/* .library-content"에 대한 스타일 정의 */
+
+
+/* 3. 메인 콘텐츠 */
+.library-content {
+  max-width: 1024px;
+  margin: 30px auto;
+  padding: 0 15px;
+}/* 선택자 "/* 4. 콘텐츠 섹션 */
+/* .content-section"에 대한 스타일 정의 */
+
+
+/* 4. 콘텐츠 섹션 */
+.content-section {
+  margin-bottom: 40px;
+}/* 선택자 ".section-title"에 대한 스타일 정의 */
+
+
+.section-title {
+  font-size: 24px;
+  color: #fff;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 10px;
+}/* 선택자 "/* home.css의 .album-row 스타일을 재활용합니다. 
+  (가로 스크롤을 위해 overflow-x 추가)
+*/
+/* .album-row"에 대한 스타일 정의 */
+
+
+/* home.css의 .album-row 스타일을 재활용합니다. 
+  (가로 스크롤을 위해 overflow-x 추가)
+*/
+.album-row {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  overflow-x: auto; /* 가로 스크롤 */
+  padding-bottom: 10px;
+}/* 선택자 "/* home.css의 .album-link 스타일 재활용 */
+/* .album-link"에 대한 스타일 정의 */
+
+
+/* home.css의 .album-link 스타일 재활용 */
+.album-link {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #fff;
+  width: 170px; /* 고정 너비 */
+  flex-shrink: 0; /* 줄어들지 않도록 설정 */
+}/* 선택자 ".album-cover-container"에 대한 스타일 정의 */
+
+
+.album-cover-container {
+  position: relative;
+  width: 170px;
+  height: 170px;
+  border-radius: 8px; /* 약간 둥글게 */
+  overflow: hidden;
+  background: #333;
+  margin-bottom: 10px;
+  transition: transform 0.2s;
+}/* 선택자 ".album-cover-container:hover"에 대한 스타일 정의 */
+
+.album-cover-container:hover {
+  transform: scale(1.03);
+}/* 선택자 ".album-cover-img"에 대한 스타일 정의 */
+
+
+.album-cover-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}/* 선택자 ".album-overlay"에 대한 스타일 정의 */
+
+
+.album-overlay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  left: 0; top: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5);
+  opacity: 0;
+  transition: opacity 0.2s;
+}/* 선택자 ".play-btn"에 대한 스타일 정의 */
+
+
+.play-btn {
+  font-size: 50px;
+  color: #fff;
+}/* 선택자 ".album-link:hover .album-overlay"에 대한 스타일 정의 */
+
+
+.album-link:hover .album-overlay {
+  opacity: 1;
+}/* 선택자 ".album-caption"에 대한 스타일 정의 */
+
+
+.album-caption {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  line-height: 1.25;
+}/* 선택자 ".album-artist"에 대한 스타일 정의 */
+
+
+.album-artist {
+  color: #aaa;
+  font-size: 14px;
+  margin-top: 4px;
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}/* 선택자 "/* 5. 사용자 타일 (Following 섹션) */
+/* .user-row"에 대한 스타일 정의 */
+
+
+
+/* 5. 사용자 타일 (Following 섹션) */
+.user-row {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  overflow-x: auto; /* 가로 스크롤 */
+  padding-bottom: 10px;
+}/* 선택자 ".user-card"에 대한 스타일 정의 */
+
+
+.user-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  width: 170px; /* 고정 너비 */
+  flex-shrink: 0; /* 줄어들지 않도록 설정 */
+}/* 선택자 ".user-avatar"에 대한 스타일 정의 */
+
+
+.user-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%; /* 원형 */
+  overflow: hidden;
+  margin-bottom: 12px;
+  background: #333;
+  transition: transform 0.2s;
+}/* 선택자 ".user-avatar:hover"에 대한 스타일 정의 */
+
+.user-avatar:hover {
+  transform: scale(1.03);
+}/* 선택자 ".user-avatar img"에 대한 스타일 정의 */
+
+
+.user-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}/* 선택자 ".user-name"에 대한 스타일 정의 */
+
+
+.user-name {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+}/* 선택자 ".user-followers"에 대한 스타일 정의 */
+
+
+.user-followers {
+  color: #aaa;
+  font-size: 14px;
+  margin-top: 4px;
+}/* 선택자 "/* 6. 하단 푸터 */
+/* .library-footer"에 대한 스타일 정의 */
+
+
+/* 6. 하단 푸터 */
+.library-footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid #333;
+  color: #888;
+  font-size: 13px;
+}/* 선택자 ".library-footer a"에 대한 스타일 정의 */
+
+
+.library-footer a {
+  color: #aaa;
+  text-decoration: none;
+  margin: 0 5px;
+}/* 선택자 ".library-footer a:hover"에 대한 스타일 정의 */
+
+
+.library-footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}

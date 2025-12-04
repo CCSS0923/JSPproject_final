@@ -1,0 +1,561 @@
+/*
+  파일 경로: src/public/css/index.css
+  이 CSS 파일은 JSP 프로젝트 화면의 시각적 스타일(레이아웃, 색상, 폰트 등)을 정의합니다.
+*/
+
+/* 선택자 "*"에 대한 스타일 정의 */
+* {
+  box-sizing: border-box;
+}/* 선택자 "body,
+html"에 대한 스타일 정의 */
+
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #181818;
+  color: white;
+}/* 선택자 ".navbar"에 대한 스타일 정의 */
+
+
+.navbar {
+  width: 100%;
+  position: sticky;
+  background: #111111;
+  color: #fff;
+  font-weight: bold;
+  font-size: 24px;
+  padding: 8px 16px;
+  gap: 20px;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}/* 선택자 ".menu"에 대한 스타일 정의 */
+
+
+.menu {
+  display: flex;
+  gap: 16px;
+  /* flex-grow: 1; */
+}/* 선택자 ".menu li a"에 대한 스타일 정의 */
+
+
+.menu li a {
+  color: white;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 3px;
+  user-select: none;
+}/* 선택자 ".menu li a:hover"에 대한 스타일 정의 */
+
+
+.menu li a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}/* 선택자 ".search-container"에 대한 스타일 정의 */
+
+
+.search-container {
+  flex-grow: 1; /* 남는 공간을 모두 차지 */
+  display: flex;
+  justify-content: center; /* 내부 요소들을 가운데 정렬 */
+  position: relative;
+}/* 선택자 ".search-box"에 대한 스타일 정의 */
+
+
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  width: 75%;
+  max-width: 520px;
+  gap: 6px;
+}/* 선택자 ".search-container input"에 대한 스타일 정의 */
+
+
+.search-container input {
+  width: 100%;
+  padding: 6px;
+  border-radius: 4px;
+  border: none;
+  background: #222;
+  color: #eee;
+}/* 선택자 ".search-btn"에 대한 스타일 정의 */
+
+  
+
+.search-btn {
+  background: #ff7700;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+}/* 선택자 ".search-results-box"에 대한 스타일 정의 */
+
+
+.search-results-box {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 4px;
+  background: #282828;
+  border: 1px solid #444;
+  border-radius: 0 0 4px 4px;
+  max-height: 320px;
+  overflow-y: auto;
+  z-index: 150;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}/* 선택자 ".search-item"에 대한 스타일 정의 */
+
+
+.search-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-bottom: 1px solid #333;
+  cursor: pointer;
+  color: #fff;
+}/* 선택자 ".search-item:hover"에 대한 스타일 정의 */
+
+
+.search-item:hover { background: #3e3e3e; }/* 선택자 ".search-item img"에 대한 스타일 정의 */
+
+.search-item img { width: 40px; height: 40px; border-radius: 4px; object-fit: cover; }/* 선택자 ".search-item button"에 대한 스타일 정의 */
+
+.search-item button {
+    background: transparent; border: 1px solid #fff; color: #fff;
+    padding: 4px 10px; border-radius: 10px; cursor: pointer;
+}/* 선택자 ".search-item button:hover"에 대한 스타일 정의 */
+
+.search-item button:hover { background: #fff; color: #000; }/* 선택자 ".user-buttons"에 대한 스타일 정의 */
+
+
+.user-buttons {
+  display: flex;
+  align-items: center; /* 버튼과 프로필 높이를 중앙 정렬 */
+  gap: 8px; /* 요소들 사이의 간격을 8px로 설정 */
+}/* 선택자 ".user-buttons button"에 대한 스타일 정의 */
+
+
+.user-buttons button {
+  width: auto;
+  height: auto;
+  border: 1.5px solid white;
+  background: transparent;
+  padding: 6px 10px;
+  color: white;
+  font-weight: 600;
+  border-radius: 4px;
+  margin-left: 8px;
+  cursor: pointer;
+  user-select: none;
+}/* 선택자 ".user-buttons button:hover"에 대한 스타일 정의 */
+
+
+.user-buttons button:hover {
+  background: white;
+  color: #ff5500;
+}/* 선택자 ".main-content"에 대한 스타일 정의 */
+
+
+.main-content {
+  max-width: 1024px;
+  margin: 30px auto;
+  padding: 0 15px;
+}/* 선택자 ".player-section"에 대한 스타일 정의 */
+
+
+.player-section {
+  display: flex;
+  justify-content: space-between;
+  background: linear-gradient(120deg, #b78874, #d1a693);
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 40px;
+  color: white;
+
+  height: 220px;
+  min-height: 220px;
+  padding-bottom: 20px;
+}/* 선택자 ".player-info"에 대한 스타일 정의 */
+
+
+.player-info {
+  max-width: 600px;
+}/* 선택자 ".user-name"에 대한 스타일 정의 */
+
+
+.user-name {
+  background: rgba(0, 0, 0, 0.5);
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 2px;
+  margin-bottom: 6px;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  user-select: none;
+}/* 선택자 ".track-title"에 대한 스타일 정의 */
+
+
+.track-title {
+  font-weight: 900;
+  font-size: 22px;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 6px 12px;
+  border-radius: 2px;
+  user-select: none;
+  width: fit-content;
+}/* 선택자 "#play-pause-btn"에 대한 스타일 정의 */
+
+
+#play-pause-btn {
+  width: 48px;
+  height: 48px;
+  margin-top: 20px;        /* ★ 원래 90px → 20px */
+  border-radius: 50%;
+  border: none;
+  background-color: #ff5500;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}/* 선택자 "#play-pause-btn .icon"에 대한 스타일 정의 */
+
+
+#play-pause-btn .icon {
+  display: none;
+  position: relative;
+}/* 선택자 "#play-pause-btn .icon.play"에 대한 스타일 정의 */
+
+
+#play-pause-btn .icon.play {
+  display: inline;
+  font-size: 25px;
+  top: -1px;
+  left: 2px;
+  position: relative;
+}/* 선택자 "#play-pause-btn .icon.pause"에 대한 스타일 정의 */
+
+
+#play-pause-btn .icon.pause {
+  display: inline;
+  font-size: 30px;
+  top: -3px;
+  position: relative;
+}/* 선택자 "#waveform"에 대한 스타일 정의 */
+
+
+#waveform {
+  width: 100%;
+  height: 300px;
+  border-radius: 4px;
+  background: transparent;
+  cursor: pointer;
+}/* 선택자 ".waveform-container"에 대한 스타일 정의 */
+
+
+.waveform-container {
+  position: relative;
+  width: 100%;
+  height: 25%;
+  margin-top: 60px;
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  padding-right: 10px;
+}/* 선택자 "#time-display"에 대한 스타일 정의 */
+
+
+#time-display {
+  min-width: 90px;
+  font-size: 14px;
+  color: white;
+}/* 선택자 ".album-cover-container"에 대한 스타일 정의 */
+
+
+.album-cover-container {
+  width: 150px;
+  height: 150px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+}/* 선택자 ".album-cover-container img"에 대한 스타일 정의 */
+
+
+.album-cover-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}/* 선택자 ".tracklist-section"에 대한 스타일 정의 */
+
+
+.tracklist-section {
+  margin-top: 30px;
+}/* 선택자 ".tracklist-section h2"에 대한 스타일 정의 */
+
+
+.tracklist-section h2 {
+  margin-bottom: 14px;
+  font-weight: 600;
+}/* 선택자 "#tracklist"에 대한 스타일 정의 */
+
+
+#tracklist {
+  background: white;
+  border-radius: 6px;
+  padding: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  max-height: 400px;
+  overflow-y: auto;
+}/* 선택자 ".track-item"에 대한 스타일 정의 */
+
+
+.track-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 14px;
+  border-bottom: 1px solid #eee;
+  gap: 12px;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}/* 선택자 ".track-item:last-child"에 대한 스타일 정의 */
+
+
+.track-item:last-child {
+  border-bottom: none;
+}/* 선택자 ".track-item:hover"에 대한 스타일 정의 */
+
+
+.track-item:hover {
+  background: #fbf7f4;
+}/* 선택자 ".track-item.active"에 대한 스타일 정의 */
+
+
+.track-item.active {
+  background: #ff9163;
+  color: white;
+}/* 선택자 ".track-item img"에 대한 스타일 정의 */
+
+
+.track-item img {
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+  object-fit: cover;
+}/* 선택자 "/* 하단 플레이바 추가 */
+/* .player-bar"에 대한 스타일 정의 */
+
+
+/* 하단 플레이바 추가 */
+.player-bar {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100vw;
+  background: #111;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08);
+  border-top: 1px solid #333;
+  padding: 12px 24px;
+  z-index: 200;
+}/* 선택자 ".player-bar-section"에 대한 스타일 정의 */
+
+
+.player-bar-section {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+}/* 선택자 "#footer-current-time,
+#footer-duration-time"에 대한 스타일 정의 */
+
+
+#footer-current-time,
+#footer-duration-time {
+  color: #ddd;
+}/* 선택자 ".volume-icon"에 대한 스타일 정의 */
+
+
+.volume-icon {
+  color: #fff;
+}/* 선택자 "/* 하단 플레이어바 버튼도 아이콘 두 개를 포함하도록 */
+/* .bar-btn"에 대한 스타일 정의 */
+
+
+/* 하단 플레이어바 버튼도 아이콘 두 개를 포함하도록 */
+.bar-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: none;
+  background: #ff5500;
+  color: #fff;
+  font-size: 23px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.25s;
+  position: relative;
+  padding: 0;
+}/* 선택자 ".bar-btn:active"에 대한 스타일 정의 */
+
+
+.bar-btn:active {
+  background: #ff7f36;
+}/* 선택자 ".bar-btn .icon"에 대한 스타일 정의 */
+
+
+.bar-btn .icon {
+  display: none;
+  position: relative;
+}/* 선택자 ".bar-btn .icon.play"에 대한 스타일 정의 */
+
+
+.bar-btn .icon.play {
+    display: inline;
+    font-size: 20px;
+    top: -1px;
+    left: 2px;
+    position: relative;
+  }/* 선택자 ".bar-btn .icon.pause"에 대한 스타일 정의 */
+
+  
+.bar-btn .icon.pause {
+    display: none; /* 초기에는 숨김 */
+    font-size: 25px;
+    top: -3px;
+    position: relative;
+  }/* 선택자 "#progress-bar"에 대한 스타일 정의 */
+
+
+#progress-bar {
+  flex-grow: 1;
+  height: 7px;
+  background-color: #bbb;
+  accent-color: #ff5500;
+  margin: 0 8px;
+  border-radius: 6px;
+  -webkit-appearance: none;
+  appearance: none;
+}/* 선택자 "#progress-bar::-webkit-slider-runnable-track"에 대한 스타일 정의 */
+
+
+#progress-bar::-webkit-slider-runnable-track {
+  height: 2px;
+  background: #bbb;
+  border-radius: 6px;
+}/* 선택자 "#progress-bar::-moz-range-track"에 대한 스타일 정의 */
+
+
+#progress-bar::-moz-range-track {
+  height: 2px;
+  background: #bbb;
+  border-radius: 6px;
+}/* 선택자 "#progress-bar::-webkit-slider-thumb"에 대한 스타일 정의 */
+
+
+#progress-bar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  background: #ff5500;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+  margin-top: -5px;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.14);
+}/* 선택자 "#progress-bar::-moz-range-thumb"에 대한 스타일 정의 */
+
+
+#progress-bar::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  background: #ff5500;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}/* 선택자 "#volume-slider"에 대한 스타일 정의 */
+
+
+#volume-slider {
+  width: 80px;
+  accent-color: #ff5500;
+  margin-left: 14px;
+  vertical-align: middle;
+  background-color: #bbb;
+  border-radius: 6px;
+  -webkit-appearance: none;
+  appearance: none;
+}/* 선택자 "#volume-slider::-webkit-slider-runnable-track"에 대한 스타일 정의 */
+
+
+#volume-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  background: #bbb;
+  border-radius: 6px;
+}/* 선택자 "#volume-slider::-moz-range-track"에 대한 스타일 정의 */
+
+
+#volume-slider::-moz-range-track {
+  height: 4px;
+  background: #bbb;
+  border-radius: 6px;
+}/* 선택자 "#volume-slider::-webkit-slider-thumb"에 대한 스타일 정의 */
+
+
+#volume-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  background: #ff5500;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+  margin-top: -5px;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.14);
+}/* 선택자 "#volume-slider::-moz-range-thumb"에 대한 스타일 정의 */
+
+
+#volume-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  background: #ff5500;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}/* 선택자 "#footer-current-time,
+#footer-duration-time"에 대한 스타일 정의 */
+
+
+#footer-current-time,
+#footer-duration-time {
+  width: 50px;
+  text-align: center;
+  color: #333;
+  font-size: 14px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}/* 선택자 ".volume-icon"에 대한 스타일 정의 */
+
+
+.volume-icon {
+  font-size: 18px;
+  margin-left: 4px;
+  cursor: pointer;
+  user-select: none;
+}
